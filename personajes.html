@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personajes Históricos</title>
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tu hoja de estilos externa por si tienes clases personalizadas como bg-rojo -->
+    <link rel="stylesheet" href="historia.css">
+</head>
+<body>
+    
+    <!-- Encabezado de la página -->
+    <header class="bg-rojo text-center py-5 mb-4 text-white">
+        <h1>Grandes Personajes de la Historia</h1>
+        <p>Homenaje a las mentes que cambiaron el rumbo de la humanidad</p>
+    </header>
+
+    <div class="container my-5">
+        <div class="row align-items-center"> 
+            
+            <!-- Columna del Carrusel (Izquierda) -->
+            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <!-- Imagen 1: Albert Einstein -->
+                        <div class="carousel-item active">
+                            <img src="https://www.infodiez.com/wp-content/uploads/2022/04/Dia_del_trabajo_infodiez-777x600.jpg" class="d-block w-100" alt="Albert Einstein">
+                        </div>
+                        <!-- Imagen 2: Marie Curie -->
+                        <div class="carousel-item">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbS-CZVmWbgBnCYNBmWfYfs8reHNqi_P8LcrF9jB-4&s" class="d-block w-100" alt="Marie Curie">
+                        </div>
+                        <!-- Imagen 3: Leonardo da Vinci -->
+                        <div class="carousel-item">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIqkz4AGzTOL1-9DNz7f8QUj-RRzPgMA4H0YLX8TMYAg&s" class="d-block w-100" alt="Leonardo da Vinci">
+                        </div>
+                    </div>
+                    
+                    <!-- Controles del Carrusel -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Columna de la Tarjeta de Información (Derecha) -->
+            <div class="col-12 col-md-6">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Personajes en la historia de Bolivia</h5>
+                        <p class="card-text">
+                            Figuras Históricas Clave del Sindicalismo:<br><br>
+                            Juan Lechín Oquendo: Máximo líder histórico de los mineros y primer secretario ejecutivo de la Central Obrera Boliviana.<br><br>
+                            Guillermo Lora: Ideólogo trotskista, redactor de la histórica Tesis de Pulacayo.César Lora: Destacado dirigente y mártir del movimiento minero asesinado en 1965.<br><br>
+                            Federico Escóbar: Líder sindical emblemático de las minas de Siglo XX.<br><br>
+                            Simón Reyes: Histórico dirigente minero y negociador sindical.<br><br>
+                        </p>
+                        <a href="#" class="btn btn-danger">Explorar biografías</a>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fin de la fila (.row) -->
+
+        <!-- Botón para regresar al index.html -->
+        <div class="text-center mt-5">
+            <a href="index.html" class="btn btn-outline-secondary px-4 py-2 rounded-pill shadow-sm">
+                Volver al Inicio
+            </a>
+        </div>
+    </div> <!-- Fin del contenedor (.container) -->
+
+    <!-- Pie de página con tus datos personales -->
+    <footer class="text-center py-4 bg-light border-top">
+        <div class="container">
+            <p class="mb-1"><strong>Nombre:</strong> Yhomara Marioly Huchani Segales</p>
+            <p class="mb-1"><strong>Carrera:</strong> Informática</p>
+            <p class="mb-0">&copy; 2026 Tarea Bootstrap - Personajes</p>
+        </div>
+    </footer>
+
+    <!-- JS de Bootstrap (Necesario para que el carrusel se mueva solo) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

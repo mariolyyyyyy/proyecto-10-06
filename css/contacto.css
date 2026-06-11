@@ -1,0 +1,5 @@
+body { background-color: #f8f9fa; }
+form { background: white; padding: 30px; border-radius: 15px; border-top: 8px solid #b22222; }
+.form-label { font-weight: bold; color: #b22222; }
+.btn-danger { background-color: #b22222; border: none; padding: 10px; font-size: 1.2rem; }
+footer { background: #212529; color: white; padding: 20px; text-align: center; }

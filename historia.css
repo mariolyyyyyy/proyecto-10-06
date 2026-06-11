@@ -1,0 +1,5 @@
+body { background-color: #fff5f5; }
+header { background: #8b0000; color: white; padding: 30px; text-align: center; }
+.accordion-button:not(.collapsed) { background-color: #b22222; color: white; }
+.accordion-body { border-left: 5px solid #b22222; font-style: italic; }
+footer { background: #212529; color: white; padding: 20px; text-align: center; }

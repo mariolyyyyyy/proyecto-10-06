@@ -1,0 +1,5 @@
+body { background-color: #f1f1f1; }
+.btn-dark { width: 250px; margin: 10px; padding: 20px; font-size: 1.1rem; border-radius: 50px; }
+.modal-header { background: #b22222; color: white; }
+.modal-content { border: 2px solid #b22222; }
+footer { background: #212529; color: white; padding: 20px; text-align: center; }
